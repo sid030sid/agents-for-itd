@@ -1,0 +1,294 @@
+{
+  "common_ground_matrix": "[{'type': 'text', 'text': '# Phase 1 Common Ground Matrix: Toward Mutual Understanding\\n\\nThis matrix synthesizes the overlapping capabilities, complementary blind spots, and exchange vectors across the consortium\u2019s quantitative and qualitative branches. It serves as a baseline boundary object to structure co-design interactions without erasing disciplinary caveats.\\n\\n| Consortium Actor | Core Capabilities (What is Captured) | Blind Spots (Known Limitations) | Mutual Needs (What is Demanded from Others) |\\n| :--- | :--- | :--- | :--- |\\n| **Modeler_EnergyMacro**<br>*(Energy-Economy-Environment)* | \u2022 Cost-optimal transitions & technology mixes<br>\u2022 Macroeconomic/GDP trajectories<br>\u2022 Sectoral mitigation & carbon pricing<br>\u2022 Resource/infrastructure inertia | \u2022 Fine-scale behavioral shifts & social tipping<br>\u2022 Local distributional equity & justice<br>\u2022 Political feasibility & institutional friction<br>\u2022 Radical disruptive innovations | \u2022 Qualitative behavioral/socio-economic narratives<br>\u2022 Policy feasibility & governance constraints<br>\u2022 Dis'}, {'type': 'text', 'text': 'aggregated vulnerability & equity metrics<br>\u2022 Downscaled climate damage functions |\\n| **Modeler_LandClimate**<br>*(Integrated Assessment - Land/Climate)* | \u2022 Land-use dynamics & agricultural transitions<br>\u2022 Terrestrial carbon cycles & AFOLU pathways<br>\u2022 Macro-socioeconomic/biophysical linkages<br>\u2022 Macro-scale CDR/bioenergy deployment limits | \u2022 Localized behavioral extreme-weather responses<br>\u2022 Micro-friction in land tenure & local decisions<br>\u2022 Sub-national/informal governance barriers<br>\u2022 High-resolution ecosystem service trade-offs | \u2022 Empirical diet-shift & land-management models<br>\u2022 Localized equity & stakeholder insights<br>\u2022 High-resolution regional impact assessments<br>\u2022 Dynamic SDG indicator metric frameworks |\\n| **SocSci_BehaviorEquity**<br>*(Behavioral & Socio-Economic)* | \u2022 Household low-carbon tech adoption drivers<br>\u2022 Perceptions of distributional fairness<br>\u2022 Social acceptance dynamics<br>\u2022 Inter-demographic inequality mapping | \u2022 Complex macroeconomic feedback loops<br>\u2022 Physical climate & atmospheric dynamics<br>\u2022 Engineering-level cost-learning curves | \u2022 Macro-economic projections & price paths<br>\u2022 Technological feasibility & rollout timelines<br>\u2022 Standardized spatial/temporal boundaries |\\n\\n---\\n\\n### Key Synthesis Insights for Co-Design\\n\\n1. **The Macro-Micro Bridge (The Primary Exchange Axis):** \\n   The quantitative modelers (`EnergyMacro`, `LandClimate`) generate structural pathways, price trajectories, and resource constraints, but lack mechanisms for micro-level agency. Conversely, `SocSci_BehaviorEquity` captures household choice and equity perceptions but lacks market-equilibrium feedback loops. **Integration requires operationalizing behavioral inputs into macro-parameters (and vice versa) without treating human agency as static elasticities.**\\n\\n2. **Unresolved Non-Technical Caveats:**\\n   * **Path Dependency vs. Disruption:** Quantitative models rely heavily on historical trends and cost-optimality, systematically missing radical socio-technical disruptions or sudden political regime shifts.\\n   * **Spatial Mismatch:** Macro-models aggregate regions to optimize global/national targets, masking the hyper-local friction of land tenure, sub-national governance, and distributional justice identified by social scientists. \\n\\n3. **Phase 1 Actionable Takeaway:** \\n   The consortium shares a common goal of mapping net-zero pathways, but must establish a shared protocol for translating qualitative social narratives and equity metrics into formats readable by optimization and integrated assessment models\u2014while honestly bounding what these combined models *cannot* predict (e.g., local social upheaval or unquantifiable institutional barriers).', 'extras': {'signature': 'EqQBCqEBAVjVB3vtOxK+bwsXL4lkcbdv9CJwDGEwmj1KyYnDmKgTdkky/8r1xFGlDBKU62//G3/GgWA5mq3Oa4Wv1g+v48bfwRrrctBxVKQZtYNGbkz+mmqauhIjvJTdpbI4obFIxJhf0xXRXc2/fZUuJI8T1WzwmGIE2bKZ2snryml14BI+He6UPPEyzS9KwqDO+qMnzVRq1zECnXwFCNLwhRHB8gI='}}]",
+  "engagement_charter": "[{'type': 'text', 'text': '# Stage 3 Multi-Stakeholder Workshop: Engagement & Co-Framing Charter\\n**Operationalizing Phase 1 of the Open Integrated Assessment Consortium**\\n\\n---\\n\\n### 1. Purpose & Community of Practice\\nThis charter establishes the operating rules for Stage 3 multi-stakeholder workshops within Phase 1 (*Toward Mutual Understanding*). We are building an enduring **Community of Practice (CoP)** that brings together quantitative modelers (`EnergyMacro`, `LandClimate`), social scientists (`SocSci_BehaviorEquity`), policy practitioners, and civil society leaders. Our aim is to co-produce net-zero and sustainable development pathways that bridge macro-economic optimization with micro-level human realities.\\n\\n### 2. Concrete Scenario and Model Priorities\\nWorkshops will not be open-ended brainstorming sessions; they are anchored strictly around three core scenario themes:\\n1. **Climate Change & Impacts:** Downscaled vulnerabilities, physical risks, and localized ecosystem trade-offs.\\n2. **Climate Action (Mitigation, Adaptation, Circularity, Land Use):** Energy transitions, AFOLU pathways, and CDR deployment limits.\\n3. **User-Driven & Policy Feasibility (Behavior & SDGs):** Social tipping points, distributional equity, and institutional constraints.\\n\\nParticipants will use the **Common Ground Matrix** as a boundary object to trace exchange vectors\u2014testing how qualitative behavioral insights can inform macro-parameters, and how economic constraints impact equity.\\n\\n### 3. Inclusive Participation Protocols\\nTo ensure equitable power dynamics and meaningful dialogue across epistemologies:\\n* **Decentering Modeling Jargon:** Quantitative modelers must articulate assumptions, cost-optimal curves, and constraints in accessible terms; social scientists and stakeholders must translate lived realities and institutional friction clearly.\\n* **Equal Epistemic Weight:** Qualitative narratives of justice, power dynamics, and historical equity are treated as co-equal to quantitative price trajectories and carbon budgets.\\n* **Facilitated Dialogue:** All workshops utilize structured turn-taking, small-group rotations, and neutral facilitation to prevent technical dominance by computer modelers.\\n\\n### 4. Zero-Exclusion Protocol for Structural Model Gaps\\nIntegrated assessment models (IAMs) have inherent mathematical and structural boundaries. To prevent the silencing of complex, unquantifiable human questions:\\n* **No Epistemic Erasure:** When stakeholders raise vital societal questions that current quantitative models cannot compute (e.g., *intergenerational trauma of displacement, geopolitical trust breakdown, or grassroots political resistance*), facilitators **will not drop or sanitize them**.\\n* **Mandatory Tagging:** These questions will be explicitly captured and tagged as **[Structural Model Gap]** in the workshop output matrix.\\n* **Research Agenda Integration:** Tagged gaps will be formally logged as boundary conditions and structural limitations of the next-generation IAMs, setting the agenda for qualitative governance overlays rather than forcing them into false-precision quantitative parameters.', 'extras': {'signature': 'EqMBCqABAVjVB3uAVgJ7SeaFFnyD3mVi+04753qbP1TyVqzci7Wl6ifCtUeCbK3/Ea8U9tq0AIyLXzibNrDdrBGM+y5QvF/qKVNkwHXF4+FgLWK7At51Qvi1tYr04eUmN8tIPmNZ3lEQnd7cSIOjoIKvmBZZm+7Xk+XU74SspYIWGjgg+NA5TbwE1aDCKp68h7JxBK2+vTae1esk2yZHUZva2a/Ong=='}}]",
+  "questions": [
+    {
+      "id": "Q_CC_01",
+      "working_group": "Climate Change",
+      "theme": "Climate Change & Impacts",
+      "question_text": "How can downscaled climate vulnerability assessments incorporate local administrative friction and the actual timeline of rural recovery funds?",
+      "originating_actors": [
+        "WG1_Citizen_Rural_Livelihood"
+      ],
+      "triage_status": "structural_model_gap",
+      "feasibility_rationale": "Current quantitative IAMs lack the fine-grained bureaucratic and administrative dynamic modeling required to simulate localized bureaucratic delays in disaster relief.",
+      "minority_view_preserved": true
+    },
+    {
+      "id": "Q_CC_02",
+      "working_group": "Climate Change",
+      "theme": "Climate Action",
+      "question_text": "What mechanisms exist within AFOLU pathways to prevent the displacement of rural communities and value intergenerational agricultural heritage?",
+      "originating_actors": [
+        "WG1_Citizen_Rural_Livelihood"
+      ],
+      "triage_status": "actionable_in_model",
+      "feasibility_rationale": "Land-use optimization models can include explicit regional constraints and tenure protections if social equity bounds are inputted as spatial parameters.",
+      "minority_view_preserved": true
+    },
+    {
+      "id": "Q_CC_03",
+      "working_group": "Climate Change",
+      "theme": "User-Driven & Policy Feasibility",
+      "question_text": "How do macro-economic carbon pricing models account for the regressive impact on rural households facing high fixed transition costs and lower baseline incomes?",
+      "originating_actors": [
+        "WG1_Citizen_Rural_Livelihood"
+      ],
+      "triage_status": "actionable_in_model",
+      "feasibility_rationale": "Macro-economic models can incorporate heterogeneous household income deciles to simulate distributional impacts of carbon pricing and revenue recycling.",
+      "minority_view_preserved": true
+    },
+    {
+      "id": "Q_CC_04",
+      "working_group": "Climate Change",
+      "theme": "Climate Change & Impacts",
+      "question_text": "In what ways do integrated assessment models capture localized water allocation inequities and the socio-economic tipping points for small-scale rural producers?",
+      "originating_actors": [
+        "WG1_Citizen_Rural_Livelihood"
+      ],
+      "triage_status": "structural_model_gap",
+      "feasibility_rationale": "Global and macro-regional integrated assessment models aggregate water basins, missing upstream-downstream power imbalances and micro-level tipping points.",
+      "minority_view_preserved": true
+    },
+    {
+      "id": "Q_CC_05",
+      "working_group": "Climate Change",
+      "theme": "Land Use and Forestry",
+      "question_text": "How can integrated assessment models account for customary land rights and prevent green land-grabbing driven by single-metric carbon forestry targets?",
+      "originating_actors": [
+        "WG1_NGO_BiodiversityLand"
+      ],
+      "triage_status": "structural_model_gap",
+      "feasibility_rationale": "Customary land tenure and legal/governance structures are non-quantifiable through optimization algorithms, representing a fundamental structural gap.",
+      "minority_view_preserved": true
+    },
+    {
+      "id": "Q_CC_06",
+      "working_group": "Climate Change",
+      "theme": "Biodiversity and Ecosystems",
+      "question_text": "What mechanisms will models use to stop trading complex, biodiverse natural forests for monoculture tree plantations under the guise of carbon neutrality?",
+      "originating_actors": [
+        "WG1_NGO_BiodiversityLand"
+      ],
+      "triage_status": "actionable_in_model",
+      "feasibility_rationale": "Models can integrate biodiversity indices and ecological quality constraints into land-use equations to penalize or restrict monoculture conversions.",
+      "minority_view_preserved": true
+    },
+    {
+      "id": "Q_CC_07",
+      "working_group": "Climate Change",
+      "theme": "Ecosystem Resilience",
+      "question_text": "How do our downscaled vulnerability assessments capture localized ecosystem tipping points that threaten the survival of forest-dependent communities before global averages register the crisis?",
+      "originating_actors": [
+        "WG1_NGO_BiodiversityLand"
+      ],
+      "triage_status": "structural_model_gap",
+      "feasibility_rationale": "Coupled climate-vegetation models operate on probabilistic thresholds that struggle to predict early localized socio-ecological collapses prior to macro-trends.",
+      "minority_view_preserved": true
+    },
+    {
+      "id": "Q_CC_08",
+      "working_group": "Climate Change",
+      "theme": "Adaptation and Mitigation Trade-offs",
+      "question_text": "Why do cost-optimal decarbonization pathways continue to externalize ecological degradation onto vulnerable rural regions through unproven land-based CDR?",
+      "originating_actors": [
+        "WG1_NGO_BiodiversityLand"
+      ],
+      "triage_status": "actionable_in_model",
+      "feasibility_rationale": "Cost optimization algorithms can be adjusted to include high penalty functions or strict supply ceilings for land-based CDR technologies.",
+      "minority_view_preserved": true
+    },
+    {
+      "id": "Q_CA_01",
+      "working_group": "Climate Action",
+      "theme": "Mitigation and Circularity",
+      "question_text": "How can integrated assessment models incorporate localized cash-flow and capital access constraints for SMEs adopting circular industrial processes?",
+      "originating_actors": [
+        "WG2_Industry_CircularSME"
+      ],
+      "triage_status": "actionable_in_model",
+      "feasibility_rationale": "Sectoral economic modules can integrate liquidity constraints and differentiated borrowing rates for small enterprises alongside macroeconomic trends.",
+      "minority_view_preserved": true
+    },
+    {
+      "id": "Q_CA_02",
+      "working_group": "Climate Action",
+      "theme": "Policy Feasibility and Supply Chains",
+      "question_text": "What structural modeling adjustments are needed to represent administrative delays and regulatory bottlenecks in secondary raw material markets?",
+      "originating_actors": [
+        "WG2_Industry_CircularSME"
+      ],
+      "triage_status": "structural_model_gap",
+      "feasibility_rationale": "Permitting timelines and administrative friction are institutional realities that evade standard continuous mathematical optimization functions.",
+      "minority_view_preserved": true
+    },
+    {
+      "id": "Q_CA_03",
+      "working_group": "Climate Action",
+      "theme": "Distributed Adaptation and Local Fairness",
+      "question_text": "How do we integrate localized environmental justice metrics and community consent mechanisms into regional circularity scenarios?",
+      "originating_actors": [
+        "WG2_Industry_CircularSME"
+      ],
+      "triage_status": "structural_model_gap",
+      "feasibility_rationale": "Community consent is a qualitative political and ethical condition that cannot be natively computed as an optimization parameter without losing its meaning.",
+      "minority_view_preserved": true
+    },
+    {
+      "id": "Q_CA_04",
+      "working_group": "Climate Action",
+      "theme": "Technology Transition and Behavioral Trust",
+      "question_text": "In what ways can qualitative insights regarding trust networks and informal knowledge sharing be translated into model-ready parameters for industrial transformation?",
+      "originating_actors": [
+        "WG2_Industry_CircularSME"
+      ],
+      "triage_status": "actionable_in_model",
+      "feasibility_rationale": "Behavioral diffusion rates and social network adoption coefficients can be estimated and parameterized within agent-based or sectoral diffusion models.",
+      "minority_view_preserved": false
+    },
+    {
+      "id": "Q_CA_05",
+      "working_group": "Climate Action",
+      "theme": "Mitigation and Circularity",
+      "question_text": "How can regional transition funds be optimized to guarantee wage parity and retraining for displaced industrial workers without stalling local emissions reduction timelines?",
+      "originating_actors": [
+        "WG2_Policymaker_Transition"
+      ],
+      "triage_status": "actionable_in_model",
+      "feasibility_rationale": "Computable General Equilibrium (CGE) models can simulate labor market transitions, re-skilling costs, and targeted welfare compensation policies.",
+      "minority_view_preserved": true
+    },
+    {
+      "id": "Q_CA_06",
+      "working_group": "Climate Action",
+      "theme": "Land Use and Forestry",
+      "question_text": "What governance mechanisms prevent land-grabbing by external carbon credit purchasers while respecting customary land rights and food security?",
+      "originating_actors": [
+        "WG2_Policymaker_Transition"
+      ],
+      "triage_status": "structural_model_gap",
+      "feasibility_rationale": "Governance structures, legal rights, and political enforcement mechanisms represent institutional variables outside the predictive scope of quantitative models.",
+      "minority_view_preserved": true
+    },
+    {
+      "id": "Q_CA_07",
+      "working_group": "Climate Action",
+      "theme": "Policy Feasibility",
+      "question_text": "How can carbon revenue recycling be structured to achieve net-negative carbon footprints while fully compensating vulnerable populations for upfront energy price spikes?",
+      "originating_actors": [
+        "WG2_Policymaker_Transition"
+      ],
+      "triage_status": "actionable_in_model",
+      "feasibility_rationale": "Fiscal policy feedback loops can be explicitly programmed into macroeconomic models to test various revenue recycling mechanisms.",
+      "minority_view_preserved": true
+    },
+    {
+      "id": "Q_CA_08",
+      "working_group": "Climate Action",
+      "theme": "Adaptation",
+      "question_text": "What criteria should municipal planners enforce to ensure equitable distribution of hard and soft resilience infrastructure across socio-economically disadvantaged districts?",
+      "originating_actors": [
+        "WG2_Policymaker_Transition"
+      ],
+      "triage_status": "structural_model_gap",
+      "feasibility_rationale": "Municipal planning criteria and equity guidelines are normative policy design choices rather than outputs of computational optimization models.",
+      "minority_view_preserved": true
+    },
+    {
+      "id": "Q_UD_01",
+      "working_group": "User-Driven",
+      "theme": "Energy Affordability and Utility Shutoffs",
+      "question_text": "How do macro-economic carbon pricing models account for the immediate risk of energy poverty and utility shutoffs for low-income renters who cannot access upfront retrofit subsidies?",
+      "originating_actors": [
+        "WG3_Citizen_LowIncome_Urban"
+      ],
+      "triage_status": "actionable_in_model",
+      "feasibility_rationale": "Income-segregated energy demand models can track baseline energy expenditures and flag households crossing affordability crisis thresholds.",
+      "minority_view_preserved": true
+    },
+    {
+      "id": "Q_UD_02",
+      "working_group": "User-Driven",
+      "theme": "Public Transit Access vs. Vehicle Electrification",
+      "question_text": "Why do integrated assessment models prioritize consumer EV adoption incentives over expanding frequent, free, or heavily subsidized public transit in dense urban neighborhoods?",
+      "originating_actors": [
+        "WG3_Citizen_LowIncome_Urban"
+      ],
+      "triage_status": "actionable_in_model",
+      "feasibility_rationale": "Transport sector mitigation modules can be reconfigured to evaluate mass transit expansion and mode-shifting scenarios alongside private vehicle electrification.",
+      "minority_view_preserved": true
+    },
+    {
+      "id": "Q_UD_03",
+      "working_group": "User-Driven",
+      "theme": "Bureaucratic Burden in Assistance Programs",
+      "question_text": "How can climate adaptation and energy assistance programs be structurally simplified to eliminate bureaucratic burdens and trauma-inducing verification processes for low-income applicants?",
+      "originating_actors": [
+        "WG3_Citizen_LowIncome_Urban"
+      ],
+      "triage_status": "structural_model_gap",
+      "feasibility_rationale": "Administrative trauma and bureaucratic design mechanisms cannot be mathematically computed within standard techno-economic frameworks.",
+      "minority_view_preserved": true
+    },
+    {
+      "id": "Q_UD_04",
+      "working_group": "User-Driven",
+      "theme": "Displacement and Green Gentrification",
+      "question_text": "What structural mechanisms and anti-displacement policies are integrated into models to prevent green gentrification from pricing vulnerable urban communities out of newly resilient neighborhoods?",
+      "originating_actors": [
+        "WG3_Citizen_LowIncome_Urban"
+      ],
+      "triage_status": "structural_model_gap",
+      "feasibility_rationale": "Real estate speculation dynamics and housing market displacement feedback loops are largely absent from standard global and regional IAM architectures.",
+      "minority_view_preserved": true
+    },
+    {
+      "id": "Q_UD_05",
+      "working_group": "User-Driven",
+      "theme": "Sufficiency and Repair Cultures",
+      "question_text": "How can next-generation IAMs integrate localized repair networks and reduced consumption ceilings as core mitigation variables rather than treating them as unquantifiable externalities?",
+      "originating_actors": [
+        "WG3_CivilSociety_Sufficiency"
+      ],
+      "triage_status": "actionable_in_model",
+      "feasibility_rationale": "Demand-side scenarios can be modeled with alternative macroeconomic growth assumptions and service-efficiency parameters.",
+      "minority_view_preserved": true
+    },
+    {
+      "id": "Q_UD_06",
+      "working_group": "User-Driven",
+      "theme": "Participatory Governance",
+      "question_text": "What structural governance mechanisms must be embedded in modeling frameworks to ensure that marginalized communities hold veto power over large-scale land and infrastructure allocations?",
+      "originating_actors": [
+        "WG3_CivilSociety_Sufficiency"
+      ],
+      "triage_status": "structural_model_gap",
+      "feasibility_rationale": "Community veto power and decentralized democratic sovereignty are political rights that defy quantification in optimization algorithms.",
+      "minority_view_preserved": true
+    },
+    {
+      "id": "Q_UD_07",
+      "working_group": "User-Driven",
+      "theme": "Resource Distribution and Affordability",
+      "question_text": "How do we reform IAM optimization algorithms to prioritize universal basic services and energy rationing before allocating carbon budgets to luxury consumption?",
+      "originating_actors": [
+        "WG3_CivilSociety_Sufficiency"
+      ],
+      "triage_status": "actionable_in_model",
+      "feasibility_rationale": "Optimization objective functions can be mathematically rewritten to prioritize equity constraints and consumption floors over standard cost-optimality.",
+      "minority_view_preserved": true
+    },
+    {
+      "id": "Q_UD_08",
+      "working_group": "User-Driven",
+      "theme": "Technological Change vs. Social Innovation",
+      "question_text": "How can modelers restructure scenario assumptions to evaluate the sufficiency pathway independently of high-risk, unproven technological removals?",
+      "originating_actors": [
+        "WG3_CivilSociety_Sufficiency"
+      ],
+      "triage_status": "actionable_in_model",
+      "feasibility_rationale": "Scenario design frameworks can easily construct alternative storylines that zero out CDR deployment and rely purely on demand reduction.",
+      "minority_view_preserved": false
+    }
+  ]
+}
