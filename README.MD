@@ -1,5 +1,11 @@
 # Evaluating LLM-based Co-Production for Real-World Inter- and Transdisciplinary Projects
 
+## Sources
+- project report: https://www.overleaf.com/project/6b1441ba8359d5ba115c0269
+- discussion about multi-agent implementation: https://gemini.google.com/app/45ba80ea2ff18ce7
+- DIAMOND project: https://csts.ethz.ch/research/diamond.html
+- research discussion "LLMs in ITD": https://gemini.google.com/app/6aa682cba6ccb4e3
+
 ## Motivation
 Inter- and transdisciplinary (ITD) projects draw on the heterogeneous knowledge, skills, and understandings of participants for co-production aimed at addressing complex societal challenges (Vienni-Baptista & Pohl, 2024). Because large language models (LLMs) can simulate heterogeneous knowledge reasoning (Xin et al., 2025), a key question is how capable they are of co-production in ITD projects. Current ITD research highlights opportunities for LLM-assisted co-production of common ITD outputs, such as boundary objects, research questions, and knowledge integration workflows (Keil & Stein, 2025). However, current ITD research lacks evaluation of LLM-based co-production across the problem and solution spaces of ITD projects. **Goal.** Addressing this gap, this project aims to evaluate the capability of LLMs for co-production across the problem and solution spaces of ITD projects in real-world settings. **Contribution.** In pursuit of this goal, this project contributes (i) insights into how LLMs perform in ITD co-production and (ii) a complement to quantitative evaluations of heterogeneity in LLMs (Wright et al., 2026).
 
